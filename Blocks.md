@@ -88,31 +88,67 @@ Shale is a unique sedimentary stone that can be found in the Ancient Caves biome
 
 Cobbled shale can be crafted using cobblestone and clay or silt balls.
 
+### Unique Blocks
+
+Here are a few unique changes to vanilla stones:
+* Cobbled and Mossy Cobbled tuff blocks, slabs, and stairs can be compressed with a shovel to create paths. They can be decompressed with a hoe.
+* Cobbled calcite can be crafted with cobblestone and bone meal.
+* Vanilla end stone has been renamed to cobbled end stone, with sprinks end stone taking its place. Cobbled end stone still generates in the end.
+
 ## New Wood Types
 
 ### Azalea
 
+Azalea wood generates in place of the oak wood in azalea trees. It is a pinkish tan wood type.
+
 ## Cobalt
+
+Cobalt is a new ore with the following building blocks:
 
 ### Cobalt Ores
 
+Cobalt Ores for each stone type generate and drop raw cobalt when mined.
+
 ### Cobalt Block
+
+Block of Cobalt ingots that can be used as a beacon base.
 
 ### Raw Cobalt Block
 
+Block of Raw Cobalt for storing mined raw cobalt.
+
 ## Oil
+
+Oil is a new ore with a multitude of uses.
 
 ### Oil Lamps
 
+Oil lamps are crafted using amethyst, crude oil, and a cobbled stone. They can be placed on walls, ceilings, floors, and underwater. There is an oil lamp for each stone type.
+
 ### Oil Shale
+
+Oil shale generates when shale and ores overlap in generation. They drop raw oil shale when mined.
 
 ### Raw Oil Shale Block
 
+Block of raw oil shale for storage of raw oil shale.
+
 ### Crude Oil Block
+
+8 Crude oil surrounding a cobbled block for storage. This block is slippery as well as flammable. When lit, it produces an _inferno_, which is a darker fire that burns forever.
 
 ### Oil Spill
 
+Crude oil can be placed on the sides of blocks and underwater. It is slippery and can be placed on each side of a block like lichen.
+
 ### Oil Fires
+
+Oil spills interact with fire to produce oil fires. When an oil spill is caught on fire or lit by a player, it becomes an oil inferno, which spreads to nearby oil spills and lights fire indefinitely.
+
+When a torch of any kind is used on the oil spill, it becomes a calmer oil fire. It has 3 variants:
+* Oil Fire
+* Soul Oil Fire
+* Redstone Oil Fire
 
 ## Silt
 
