@@ -202,6 +202,8 @@ Mixed bricks are crafted from a combination of silt and regular bricks. They are
 
 ## Cement
 
+Cement and Pavement blocks similar to concrete with the exception that they maintain their connections when hardened. When cement is mixed with water, the resulting pavement will only have edges on sides where it was not connected to other cement.
+
 ### Cement
 
 ### Pavement
