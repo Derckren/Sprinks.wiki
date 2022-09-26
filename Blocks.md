@@ -150,23 +150,55 @@ When a torch of any kind is used on the oil spill, it becomes a calmer oil fire.
 * Soul Oil Fire
 * Redstone Oil Fire
 
+### Redstone Oil Fire
+
+A red fire created when a redstone torch is used on an oil spill or an oil spill is given a redstone signal. This oil fire gives a strong signal to all sides where oil is not placed. It receives power from all sides that oil is placed. When it is given a pulse or a redstone torch is used on it, it returns to a normal oil spill.
+
+Redstone fire will burn entities but not items, allowing for users to easily cook food without burning it.
+
 ## Silt
+
+Silt is a new clay-like dirt that generates in Ancient Caves. It has many uses.
 
 ### Silt
 
+Silt is the base block that generates in Ancient Caves. When mined, it drops 4 silt balls which can be crafted back into silt. It can be smelted into terracotta. When bone meal is used on it, it generates cave sprouts on nearby silt blocks.
+
 ### Cave Sprouts
+
+Cave sprouts are a new plant that generates on silt in Ancient Caves. It can be harvested with shears and placed on many dirt and stone types.
 
 ## Fossils
 
+Fossil blocks are blocks that generate on silt in Ancient Caves. They can be used to craft several decoration items.
+
 ### Fossil Blocks
+
+Fossil blocks generate on silt blocks in Ancient Caves. There are 3 types:
+* Ribs Fossil
+* Bone Fossil
+* Skull Fossil
+
+When broken with a pickaxe, they drop bone meal. When mined with a silk touch pickaxe, they drop themselves. They can be placed on any side of a block as well as underwater. They will break instantly.
 
 ### Fossil Decorations
 
+Fossil decorations can be crafted using fossil blocks. Each block crafts a decoration:
+* Ribs fossils can craft a Ribs ladder block
+* Bone fossils can craft bone torches
+* Skull fossils can craft a skull candle block
+
 ## Bricks
+
+There are a few new types of brick blocks.
 
 ### Silt Bricks
 
+Silt bricks are crafted from the silt brick item in the same manner of clay. It is a browner version of the clay bricks.
+
 ### Mixed Bricks
+
+Mixed bricks are crafted from a combination of silt and regular bricks. They are a combination of red and brown bricks that form a common mixed brick pattern.
 
 ## Cement
 
