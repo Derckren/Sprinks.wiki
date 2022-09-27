@@ -63,7 +63,7 @@ Note that not all stone variants use moss for this. Some stones have a unique mo
 
 Note that the variants can be crafted using the methods described above or by using a stonecutter. Most variants have unique quirks regarding crafting to maintain a balanced environment. For example, deepslate variants can be crafted from cobbled deepslate to maintain crafting recipes in the base game.
 
-### Ores
+### Stone Ores
 
 Ore variants generate for the following stone types:
 * Stone
