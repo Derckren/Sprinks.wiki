@@ -14,7 +14,9 @@ Sprinks was developed almost entirely by me with help from people listed in the 
 * [Items](https://github.com/Derckren/Sprinks/wiki/Items)
 * [Biomes](https://github.com/Derckren/Sprinks/wiki/Biomes)
 * [Enchantments](https://github.com/Derckren/Sprinks/wiki/Enchantments)
+* [Advancements](https://github.com/Derckren/Sprinks/wiki/Advancements)
 * [Tweaks](https://github.com/Derckren/Sprinks/wiki/Tweaks)
 
-## Credits
-[Credits](https://github.com/Derckren/Sprinks/wiki/Credits)
+## Other
+* [Credits](https://github.com/Derckren/Sprinks/wiki/Credits)
+* [Change Logs](https://github.com/Derckren/Sprinks/wiki/Change-Logs)
