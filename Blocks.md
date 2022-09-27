@@ -1,5 +1,9 @@
 # Blocks
 
+Sprinks offers several new blocks. They are listed below.
+
+***
+
 ## Stone Variants
 
 ### Stone Blocks
@@ -8,56 +12,70 @@ Every stone has been modified to fit a general format. These stones are given th
 
 * Cobbled 
 
-Generic cobbled variant obtained by mining the regular stone
+  * Generic cobbled variant obtained by mining the regular stone
 
 * Mossy Cobbled
 
-Mossy version of cobbled crafted with the cobbled block as well as a block of the given mossy type.
+  * Mossy version of cobbled crafted with the cobbled block as well as a block of the given mossy type.
 Note that not all stone variants use moss for this. Some stones have a unique mossy form, such as deepslate using sculk.
 
 * Regular
 
-Default stone that generates naturally.
+  * Default stone that generates naturally.
 
 * Smooth
 
-Obtained from smelting regular stone, smooth stone offers an alternative texture to each stone type.
+  * Obtained from smelting regular stone, smooth stone offers an alternative texture to each stone type.
 
 * Polished
 
-Crafted from regular stone, the polished versions are a shiny blocky variant of each stone type.
+  * Crafted from regular stone, the polished versions are a shiny blocky variant of each stone type.
 
 * Glossy
 
-Obtained from smelting polished stone, glossy stone consists of the polished texture without the square grid-like edges on each block.
+  * Obtained from smelting polished stone, glossy stone consists of the polished texture without the square grid-like edges on each block.
 
 * Bricks
 
-Basic brick texture obtained from polished stone.
+  * Basic brick texture obtained from polished stone.
 
 * Mossy Bricks
 
-Mossy variant of the brick texture.
+  * Mossy variant of the brick texture.
 
 * Tiles
 
-Tiled variant of each stone obtained by the brick variant.
+  * Tiled variant of each stone obtained by the brick variant.
 
 * Chiseled
 
-Decorative variant for each stone. Obtained uniquely for most stone types.
+  * Decorative variant for each stone. Obtained uniquely for most stone types.
 
 * Cracked Bricks
 
-Cracked Brick variant obtained by smelting the regular brick variant.
+  * Cracked Brick variant obtained by smelting the regular brick variant.
 
 * Cracked Tiles
 
-Cracked Tiles variant obtained by smelting the regular tiles variant.
+  * Cracked Tiles variant obtained by smelting the regular tiles variant.
 
 ### Crafting
 
 Note that the variants can be crafted using the methods described above or by using a stonecutter. Most variants have unique quirks regarding crafting to maintain a balanced environment. For example, deepslate variants can be crafted from cobbled deepslate to maintain crafting recipes in the base game.
+
+### Ores
+
+Ore variants generate for the following stone types:
+* Stone
+* Granite
+* Diorite
+* Andesite
+* Limestone
+* Calcite
+* Deepslate
+* Tuff
+
+***
 
 ## New Stone Types
 
@@ -95,11 +113,15 @@ Here are a few unique changes to vanilla stones:
 * Cobbled calcite can be crafted with cobblestone and bone meal.
 * Vanilla end stone has been renamed to cobbled end stone, with sprinks end stone taking its place. Cobbled end stone still generates in the end.
 
+***
+
 ## New Wood Types
 
 ### Azalea
 
 Azalea wood generates in place of the oak wood in azalea trees. It is a pinkish tan wood type.
+
+***
 
 ## Cobalt
 
@@ -116,6 +138,8 @@ Block of Cobalt ingots that can be used as a beacon base.
 ### Raw Cobalt Block
 
 Block of Raw Cobalt for storing mined raw cobalt.
+
+***
 
 ## Oil
 
@@ -156,6 +180,8 @@ A red fire created when a redstone torch is used on an oil spill or an oil spill
 
 Redstone fire will burn entities but not items, allowing for users to easily cook food without burning it.
 
+***
+
 ## Silt
 
 Silt is a new clay-like dirt that generates in Ancient Caves. It has many uses.
@@ -167,6 +193,8 @@ Silt is the base block that generates in Ancient Caves. When mined, it drops 4 s
 ### Cave Sprouts
 
 Cave sprouts are a new plant that generates on silt in Ancient Caves. It can be harvested with shears and placed on many dirt and stone types.
+
+***
 
 ## Fossils
 
@@ -188,6 +216,22 @@ Fossil decorations can be crafted using fossil blocks. Each block crafts a decor
 * Bone fossils can craft bone torches
 * Skull fossils can craft a skull candle block
 
+***
+
+## Parched Dripstone
+
+Parched dripstone is a variant of dripstone generating in Ancient Caves.
+
+### Pointed parched dripstone
+
+Generates in Ancient Caves. Can only be mined with a silk touch pickaxe. Breaks when fallen on. Produces dust particles when placed upside down. Obtained by smelting pointed dripstone
+
+### Pointed Dripstone Block
+
+Can only be mined with silk touch. Crafted from smelting dripstone block or with 4 pointed parched dripstone.
+
+***
+
 ## Bricks
 
 There are a few new types of brick blocks.
@@ -199,6 +243,8 @@ Silt bricks are crafted from the silt brick item in the same manner of clay. It 
 ### Mixed Bricks
 
 Mixed bricks are crafted from a combination of silt and regular bricks. They are a combination of red and brown bricks that form a common mixed brick pattern.
+
+***
 
 ## Cement
 
