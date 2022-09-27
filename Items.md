@@ -16,7 +16,7 @@ The following items make up the cobalt family:
 * Cobalt Nugget
 * Raw Cobalt
 
-### Tools
+### Cobalt Tools
 
 There exists cobalt versions of the sword, pickaxe, axe, shovel, and hoe. There are also cobalt helmets, chestplates, leggings, and boots as well as cobalt horse armor. These tools are similar to diamond tools but have lesser durability, protection, mining speed, and enchantability. Cobalt tools can be smelted down into cobalt nuggets.
 
