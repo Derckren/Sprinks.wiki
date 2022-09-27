@@ -14,6 +14,7 @@ All code was written by Derckren
 * Smooth Deepslate is pulled from Mojang snapshot texture
 
 ## Contributions
+* Maggs
 * RustedWF
 * Racram04
 
