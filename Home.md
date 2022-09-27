@@ -9,3 +9,12 @@ The mod was developed with the mindset of being a foundation to other modpacks, 
 Sprinks was developed almost entirely by me with help from people listed in the credits.
 
 ## Roadmap
+* [Features](https://github.com/Derckren/Sprinks/wiki/Features)
+* [Blocks](https://github.com/Derckren/Sprinks/wiki/Blocks)
+* [Items](https://github.com/Derckren/Sprinks/wiki/Items)
+* [Biomes](https://github.com/Derckren/Sprinks/wiki/Biomes)
+* [Enchantments](https://github.com/Derckren/Sprinks/wiki/Enchantments)
+* [Tweaks](https://github.com/Derckren/Sprinks/wiki/Tweaks)
+
+## Credits
+[Credits](https://github.com/Derckren/Sprinks/wiki/Credits)
