@@ -17,6 +17,7 @@ All code was written by Derckren
 * Maggs
 * RustedWF
 * Racram04
+* goeypants
 
 ## Special Thanks
 * Eileen
